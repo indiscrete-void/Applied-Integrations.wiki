@@ -32,3 +32,5 @@ To configure me multi-controller you should reproduce these steps:
 5. Try to inject/extract/craft some matter from configuration in network card in network from configured card, if all configured matter types are accessed properly, then your
 configuration is done.
  
+**Gui**
+![](https://i.imgur.com/QRE5hd4.png)
