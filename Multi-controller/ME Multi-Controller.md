@@ -2,7 +2,7 @@
 ME multi-controller rib to adjacent network(s) connected trough ME multi-controller ports. 
 
 Right clicking any rib of formed ME multi-controller will open it's GUI. All slots with network card in background is used to store
-[network cards](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Network-Card). There is 30 slots for network card. If placed network card(s) has any written data, 
+[network cards](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Network-Card). There is 30 slots for network cards. If placed network card(s) has any written data, 
 then ME multi-controller will apply this to network written in network card.
 
 ME multi-controller can share these types of network content:
