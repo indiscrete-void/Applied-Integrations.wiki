@@ -15,7 +15,8 @@ range of 3x3x3 and 5x5x5 or 3x3x3 and 7x7x7(not decided yet)
 
 **Construction**  
 Construction of this multi-block is pretty easy, it's central block should be *[ME multi-controller core](
-https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)*
+https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)*  
+![](https://i.imgur.com/WVa2Tps.png)
 
 Shape of this multi-block is rectangular. ME multi-controller rib should be placed in place of all geometrical ribs and corners of 
 this multi-block. Each edge of this multiblock can be filled with both [ME multi-controller port](
@@ -32,5 +33,5 @@ To configure me multi-controller you should reproduce these steps:
 5. Try to inject/extract/craft some matter from configuration in network card in network from configured card, if all configured matter types are accessed properly, then your
 configuration is done.
  
-**Gui**
-![](https://i.imgur.com/QRE5hd4.png)
+**Gui**  
+![](https://i.imgur.com/CrVANOU.png)

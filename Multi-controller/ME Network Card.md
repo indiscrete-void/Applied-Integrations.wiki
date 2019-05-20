@@ -1,0 +1,1 @@
+**ME network card** is item needed for setting custom access permissions for connected to [ME M.C.] networks
