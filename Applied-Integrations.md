@@ -5,3 +5,5 @@
 * More p2p tunnels
 
 And many other features
+
+###*Some features described in wiki may not work, remember that mod is still in beta*
