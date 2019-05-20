@@ -1,1 +1,1 @@
-**ME network card** is item needed for setting custom access permissions for connected to [ME M.C.] networks
+**ME network card** is item needed for setting custom access permissions for connected to [ME M.C.](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller) networks
