@@ -1,4 +1,4 @@
-## Applied Integrations
+## [Applied Integrations](https://github.com/AzazeII/Applied-Integrations/wiki/Applied-Integrations)
 **Blocks**  
 * [ME energy interface](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Energy-Interface)
 * **[ME multi-controller](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller)**
