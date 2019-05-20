@@ -1,4 +1,4 @@
-**ME Multi-Controller** is a mutli-block with size from 3x3x3 to 5x5x5. It used to share various content of it's main network connected
+**ME Multi-Controller** is a mutli-block with size from 3x3x3 to 5x5x5. It used to share various content of it's main network connected trough
 ME multi-controller rib to adjacent network(s) connected trough ME multi-controller ports. 
 
 Right clicking any rib of formed ME multi-controller will open it's GUI. All slots with network card in background is used to store
