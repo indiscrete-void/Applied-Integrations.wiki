@@ -6,6 +6,7 @@
     * [Rib](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)
     * [Housing](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)
     * [Port](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)
+    * [Terminal](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Terminal)
 * **Singularity storage system**
     * ME defence tower
     * ME pylon
