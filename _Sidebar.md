@@ -7,7 +7,7 @@
     * [Housing](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)
     * [Port](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)
     * [Terminal](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Terminal)
-* **Singularity storage system**
+* **[Singularity storage system](https://github.com/AzazeII/Applied-Integrations/wiki/Singularity-Storage-System)**
     * ME defence tower
     * ME pylon
     * Black hole
@@ -27,10 +27,10 @@
     * ME mana storage bus
     * ME mana interface
 * **P2P Tunnels**
-    * [ME P2P Tunnel - Will]()
-    * [ME P2P Tunnel - Ember]()
-    * [ME P2P Tunnel - Mana]()
-    * [ME P2P Tunnel - Starlight]()
+    * [ME P2P Tunnel - Will](https://github.com/AzazeII/Applied-Integrations/wiki/Tunnel-Will)
+    * [ME P2P Tunnel - Ember](https://github.com/AzazeII/Applied-Integrations/wiki/Tunnel-Ember)
+    * [ME P2P Tunnel - Mana](https://github.com/AzazeII/Applied-Integrations/wiki/Tunnel-Mana)
+    * [ME P2P Tunnel - Starlight](https://github.com/AzazeII/Applied-Integrations/wiki/Tunnel-Starlight)
 
 **Items**  
 * [Network card](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Network-Card)
