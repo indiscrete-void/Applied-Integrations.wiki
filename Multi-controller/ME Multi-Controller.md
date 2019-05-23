@@ -10,8 +10,7 @@ ME multi-controller can share these types of network content:
 * Crafting patterns
 * Crafting CPU(s)
 
-Currently this multi-block can only be constructed with 5x5x5 size, but in next major update it will get ability to work in size in
-range of 3x3x3 and 5x5x5 or 3x3x3 and 7x7x7(not decided yet)
+Currently this multi-block can be constructed in range from 3x3x3 to 7x7x7
 
 **Construction**  
 Construction of this multi-block is pretty easy, it's central block should be *[ME multi-controller core](
@@ -19,10 +18,9 @@ https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Core)*
 ![](https://i.imgur.com/WVa2Tps.png)
 
 Shape of this multi-block is rectangular. ME multi-controller rib should be placed in place of all geometrical ribs and corners of 
-this multi-block. Each edge of this multiblock can be filled with both [ME multi-controller port](
+this multi-block. Each edge of this multi-block can be filled with both [ME multi-controller port](
 https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Port) 
-and [ME multi-controller housing](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Housing). Maximum amount of ports per edge is five, you can still place more than five ports on
-each edge, but you'll not be able to link more than 30 filters(network cards) to corresponding port.
+and [ME multi-controller housing](https://github.com/AzazeII/Applied-Integrations/wiki/ME-Multi-Controller-Housing). Central "axis" blocks on each edge **must** be port 
 
 **Configuration**  
 To configure me multi-controller you should reproduce these steps:
