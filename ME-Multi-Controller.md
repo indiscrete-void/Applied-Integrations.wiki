@@ -1,4 +1,4 @@
-**ME Multi-Controller** is a mutli-block with size from 3x3x3 to 5x5x5. It used to share various content of it's main network connected trough
+**ME Multi-Controller** is a mutli-block with size from 3x3x3 to 7x7x7. It used to share various content of it's main network connected trough
 ME multi-controller rib to adjacent network(s) connected trough ME multi-controller ports. 
 
 Right clicking any rib of formed ME multi-controller will open it's GUI. All slots with network card in background is used to store
@@ -9,8 +9,6 @@ ME multi-controller can share these types of network content:
 * Network storage 
 * Crafting patterns
 * Crafting CPU(s)
-
-Currently this multi-block can be constructed in range from 3x3x3 to 7x7x7
 
 **Construction**  
 Construction of this multi-block is pretty easy, it's central block should be *[ME multi-controller core](
