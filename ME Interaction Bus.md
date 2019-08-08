@@ -13,3 +13,17 @@ interaction bus uses empty bottle on cauldron with water), then changed item wil
 back to ME system.
 
 **GUI**
+![](https://imgur.com/ZFvN9lV.png)  
+A. **Click mode control button**. Determines whether bus will use the shift when clicks  
+B. **Filter area**. Used for specifying list of items that bus will try to use  
+C. **Upgrade slots**. Allows player to upgrade bus by placing cards in these slots.  
+Capacity card - increases size of filter area.  
+Redstone card - allows user to specify redstone control mode for the bus.
+Acceleration card - allows user to speed up the bus  
+D. **Filter tab**. Tab with filter area and other content from this section 
+
+![](https://imgur.com/0nJ4l95.png)  
+E. **Inventory tab**. Tab with inventory with items that the interaction bus will use when
+clicking with items from filter area  
+F. **Inventory of inner player in interaction bus**. Used by the intercation bus when it
+uses items from the filter area
