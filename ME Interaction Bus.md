@@ -25,5 +25,5 @@ D. **Filter tab**. Tab with filter area and other content from this section
 ![](https://imgur.com/0nJ4l95.png)  
 E. **Inventory tab**. Tab with inventory with items that the interaction bus will use when
 clicking with items from filter area  
-F. **Inventory of inner player in interaction bus**. Used by the intercation bus when it
+F. **Inventory of inner player in interaction bus**. Used by the interaction bus when it
 uses items from the filter area

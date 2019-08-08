@@ -2,8 +2,7 @@
 * Energy storage cells, buses, blocks, items etc. 
 * ME network multi blocks: ME multi-controller and logic bus. 
 * Singularities storage system
-* More p2p tunnels
-* And more useful things
+* More p2p tunnels  
 
 And many other features
 
