@@ -19,7 +19,6 @@ B. **Filter area**. Used for specifying list of items that bus will try to use
 C. **Upgrade slots**. Allows player to upgrade bus by placing cards in these slots.  
 Capacity card - increases size of filter area.  
 Redstone card - allows user to specify redstone control mode for the bus.
-Acceleration card - allows user to speed up the bus  
 D. **Filter tab**. Tab with filter area and other content from this section 
 
 ![](https://imgur.com/0nJ4l95.png)  
