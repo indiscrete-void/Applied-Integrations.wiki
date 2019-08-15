@@ -28,3 +28,9 @@ E. **Inventory tab**. Tab with inventory with items that the interaction bus wil
 clicking with items from filter area  
 F. **Inventory of inner player in interaction bus**. Used by the interaction bus when it
 uses items from the filter area
+
+**Notes**
+Internally interaction bus has four rounds of modulation click. When it ticks it modulates clicks in this order:  
+Calls onItemRightClick of filtered item(s) -> Interact entities -> Click on facing block with filtered item -> Calls onItemUse of filtered item(s).  
+Normally this feature doesn't changes anything, but if interaction bus has installed crafting and redstone cards and redstone mode is "activate on pulse",
+then interaction bus will only modulate one round of clicks per pulse in order described above 
